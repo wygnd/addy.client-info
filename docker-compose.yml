@@ -1,9 +1,10 @@
+name: bitrix_addy-frontend-client_info
 services:
   frontend:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: bitrix-frontend-users-stat
+    container_name: bitrix_addy-frontend-client-info
     restart: on-failure
     ports:
       - '127.0.0.1:3100:8080'
