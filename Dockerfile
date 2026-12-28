@@ -2,8 +2,9 @@ FROM node:lts-alpine AS build-stage
 WORKDIR /app
 
 COPY package*.json pnpm-lock.yaml ./
-RUN corepack enable
-RUN corepack prepare pnpm@latest --activate
+
+RUN npm install -g pnpm@12.29.0
+
 RUN pnpm install --frozen-lockfile
 
 RUN date
